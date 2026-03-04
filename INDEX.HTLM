@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comunidad Privada</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+    text-align: center;
+}
+section {
+    padding: 60px 20px;
+}
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+h2 {
+    color: #d4af37;
+}
+p {
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.6;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #d4af37;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.btn:hover {
+    opacity: 0.8;
+}
+.highlight {
+    color: #d4af37;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+    <h1>Únete a una comunidad privada de ejecutores</h1>
+    <p>No es un grupo de señales. Es un entorno de disciplina, estrategia y crecimiento real.</p>
+    <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20ingresar%20a%20la%20comunidad">UNIRME AHORA</a>
+</section>
+
+<section>
+    <h2>El problema no es el mercado</h2>
+    <p>Es el entorno en el que estás.</p>
+    <p>Si estás cansado de grupos llenos de ruido, señales sin explicación y operar solo, necesitas un entorno diferente.</p>
+</section>
+
+<section>
+    <h2>¿Qué obtienes dentro?</h2>
+    <p>✔️ Análisis estructurados</p>
+    <p>✔️ Enfoque en mentalidad y disciplina</p>
+    <p>✔️ Comunidad privada filtrada</p>
+    <p>✔️ Dirección clara para ejecutar</p>
+</section>
+
+<section>
+    <h2>Inversión única</h2>
+    <p>Acceso privado de por vida</p>
+    <p>Sin mensualidades</p>
+    <p class="highlight">$140 USD</p>
+    <a class="btn" href="https://wa.me/573000000000?text=Quiero%20acceder%20a%20la%20comunidad%20de%20140%20USD">ACCEDER AHORA</a>
+</section>
+
+</body>
+</html>
